@@ -1,0 +1,22 @@
+{
+  "name": "westmere",
+  "family": "Intel Core i3-380M",
+  "year": 2010,
+  "isa": "sse4.2",
+  "physical_cores": 2,
+  "logical_threads": 4,
+  "has_sse2": true,
+  "has_sse3": true,
+  "has_ssse3": true,
+  "has_sse4_1": true,
+  "has_sse4_2": true,
+  "has_avx": false,
+  "has_avx2": false,
+  "has_fma": false,
+  "cache_l1_bytes": 32768,
+  "cache_l2_bytes": 262144,
+  "cache_l3_bytes": 4194304,
+  "preferred_backend": "sse_backend",
+  "cache_block_size": 32,
+  "notes": "Reference hardware. No AVX. Baseline for all PCTM development."
+}

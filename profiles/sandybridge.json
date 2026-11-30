@@ -1,0 +1,22 @@
+{
+  "name": "sandybridge",
+  "family": "Intel Core 2nd Gen",
+  "year": 2011,
+  "isa": "avx",
+  "physical_cores": 4,
+  "logical_threads": 8,
+  "has_sse2": true,
+  "has_sse3": true,
+  "has_ssse3": true,
+  "has_sse4_1": true,
+  "has_sse4_2": true,
+  "has_avx": true,
+  "has_avx2": false,
+  "has_fma": false,
+  "cache_l1_bytes": 32768,
+  "cache_l2_bytes": 262144,
+  "cache_l3_bytes": 8388608,
+  "preferred_backend": "avx_backend",
+  "cache_block_size": 64,
+  "notes": "First AVX-capable generation. 256-bit ymm registers available."
+}

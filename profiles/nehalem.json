@@ -1,0 +1,22 @@
+{
+  "name": "nehalem",
+  "family": "Intel Core i7 (Nehalem)",
+  "year": 2008,
+  "isa": "sse4.1",
+  "physical_cores": 4,
+  "logical_threads": 8,
+  "has_sse2": true,
+  "has_sse3": true,
+  "has_ssse3": true,
+  "has_sse4_1": true,
+  "has_sse4_2": false,
+  "has_avx": false,
+  "has_avx2": false,
+  "has_fma": false,
+  "cache_l1_bytes": 32768,
+  "cache_l2_bytes": 262144,
+  "cache_l3_bytes": 8388608,
+  "preferred_backend": "sse_backend",
+  "cache_block_size": 32,
+  "notes": "Older than Westmere. No SSE4.2. Use if running on 2008-era hardware."
+}
